@@ -1,0 +1,16 @@
+/* Pizza Arena 4.7.8 — bilingual assessment practice.
+   Professional practice cards, no Firebase scoring or leaderboard writes. */
+body #paper-select .questions-paper:last-child{grid-column:auto!important;min-height:224px!important}
+body #paper-select .questions-assessment-paper{border-top-color:#dc9b29!important;background:linear-gradient(145deg,#fffefa,#fff9e7)!important}
+#paper-select .questions-assessment-paper .questions-paper-count{background:#fff0cd;color:#86601b;border-color:#e8d39f}
+#paper-select .questions-assessment-paper .questions-paper-difficulty{color:#856127}
+@media(max-width:680px){body #paper-select .questions-paper:last-child{min-height:181px!important}}
+/* The assessment screen uses the original quiz classes and theme, not card-specific styling. */
+#assessment-practice { padding: 0; background: var(--bg-color); }
+#assessment-practice .aq-instruction { color:var(--text-muted);font-size:13px;font-weight:600;margin:0 0 4px;line-height:1.5; }
+#assessment-practice .opt-btn.aq-selected { border-color:var(--corp-blue); }
+#assessment-practice .opt-btn.aq-selected .opt-letter { background:var(--corp-blue);color:#fff; }
+#assessment-practice .aq-action { width:100%;margin-top:5px; }
+#assessment-practice .aq-action[hidden],#assessment-practice .translate-btn[hidden] { display:none!important; }
+#assessment-practice .aq-action:disabled { opacity:.5;cursor:default; }
+#assessment-practice .aq-note { font-size:12px;color:var(--text-muted);margin-top:10px;line-height:1.5; }
